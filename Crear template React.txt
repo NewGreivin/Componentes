@@ -1,0 +1,1 @@
+npm créate vite@latest . -- --template react
